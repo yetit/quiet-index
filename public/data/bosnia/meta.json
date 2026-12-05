@@ -29,13 +29,13 @@
   "open",
   "screen"
  ],
- "built": "2026-10-22",
+ "built": "2026-12-05",
  "sources": {
   "dem": "Copernicus DEM GLO-90",
-  "osm": "2026-10-22",
+  "osm": "2026-12-05",
   "buildings": {
-   "fetched": "2026-10-22",
-   "count": 2506081
+   "fetched": "2026-12-05",
+   "count": 2541586
   },
   "light": {
    "source": "GIBS VIIRS_SNPP_GapFilled_BRDF_Corrected_DayNightBand_Radiance",
@@ -51,21 +51,21 @@
   "pop": "WorldPop 2020 unconstrained 100 m"
  },
  "cells": 823463,
- "screened": 168557,
- "bytes": 4684099,
- "scoresBytes": 1322588,
+ "screened": 171166,
+ "bytes": 4689805,
+ "scoresBytes": 1325338,
  "meanEncoded": {
   "mask": 1,
   "motorway": 234,
   "trunk": 245.6,
   "primary": 100.1,
-  "secondary": 80.3,
-  "tertiary": 104.8,
-  "local": 31.8,
+  "secondary": 77.4,
+  "tertiary": 104.4,
+  "local": 31.9,
   "rail": 203.7,
   "air": 227.5,
-  "building": 21.6,
-  "tower": 99.1,
+  "building": 21.5,
+  "tower": 98.9,
   "light": 76.4,
   "pop": 81.9,
   "forest": 33.1,
